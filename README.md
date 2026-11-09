@@ -17,6 +17,8 @@ and real IAM graph analysis — running end-to-end against an AWS sandbox accoun
 | 4 | Least-privilege policy generator | Not built | `remediate.py` has explicit `NotImplementedError` |
 
 
+
+
 **Every feature listed as Live runs end-to-end against a real AWS account — no stub detections.**
 **Phases 1–3 were prioritized to completion; Phase 4 was explicitly cut, not silently stubbed.**
 
