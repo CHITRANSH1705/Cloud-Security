@@ -5,6 +5,8 @@ IAM Remediation Engine — Severity-Scaled Response
 
 Remediation tiers (governed by risk_score from the IAM permission graph):
 
+
+
     HARD   (risk_score >= 70, or score is None — fail-safe):
         • Delete ALL access keys for the principal
         • Attach an explicit Deny policy: {"Effect":"Deny","Action":"s3:*","Resource":"*"}
